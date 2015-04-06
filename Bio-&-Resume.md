@@ -12,3 +12,5 @@ A short 100+ word bio about myself.
 ## Experience
 
 ## Skill Set
+Adobe Illustrator
+Adobe InDesign
