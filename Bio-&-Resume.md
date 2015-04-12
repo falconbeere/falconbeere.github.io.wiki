@@ -5,7 +5,6 @@ My name is Falon Beere, I am a VCD major at Eastern Washington University. I gre
 
 ## Contact Information
 Email: falon.beere@eagles.ewu.edu
-Phone number: 
 
 ## Education
 1. Goldendale High School
