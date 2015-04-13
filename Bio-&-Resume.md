@@ -21,9 +21,12 @@ My name is Falon Beere, I am a junior and a VCD major at Eastern Washington Univ
 * Working on my family farm during the summers from 2007-present. I worked as a general farm hand, helping fix fences, move cows, move irrigation lines to water fields, and help fix the farm equipment.
 
 ## Skill Set
-1. Adobe Illustrator
-2. Adobe InDesign
+1. Adobe Illustrator 
+  - can use Illustrator to create designs, can use the pen tool
+2. Adobe InDesign 
+  - can use InDesign to create a variety of things, including brochures and books
 3. Drawing (traditional and Photoshop)
+  - can use graphite pencils to create portraits, and can use Photoshop to draw and color drawings
 
 ## Awards / Achievements / Additional Items
 * Voted 'Most Likely to Write a Novel' in high school journalism.
