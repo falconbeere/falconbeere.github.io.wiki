@@ -3,11 +3,21 @@
 [Age of Ultron](https://www.youtube.com/watch?v=CieuGZ7TthE)
 <iframe width="560" height="315" src="https://www.youtube.com/embed/CieuGZ7TthE" frameborder="0" allowfullscreen></iframe>
 
+[Meghan Trainor - All About That Bass](https://www.youtube.com/watch?v=7PCkvCPvDXk)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7PCkvCPvDXk" frameborder="0" allowfullscreen></iframe>
+
+[SHAKE IT OFF - Taylor Swift | @MattSteffanina ft 11 y/o Taylor (Dance Video)](https://www.youtube.com/watch?v=FvnjnrCZsho)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/FvnjnrCZsho" frameborder="0" allowfullscreen></iframe>
+
+[Historically Accurate Disney Princesses](https://www.youtube.com/watch?v=c3Fr5wUZL2A)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/c3Fr5wUZL2A" frameborder="0" allowfullscreen></iframe>
+
+[How To: My Quick and Easy Hairstyles | Zoella](https://www.youtube.com/watch?v=my3Bfd6qYrs)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/my3Bfd6qYrs" frameborder="0" allowfullscreen></iframe>
+
 ## Audio
 
-<iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/188792973&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
 
-<iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/190628327&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
 
 ## Pictures
 * ![](http://www.entrepreneurmiddleeast.com/wp-content/uploads/2014/04/tea.jpg)
